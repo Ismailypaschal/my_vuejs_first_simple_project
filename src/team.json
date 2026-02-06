@@ -1,0 +1,37 @@
+{
+    "name": "Ismiley",
+    "spots": 6,
+
+    "members": [
+  {
+    "name": "John Doe",
+    "email": "johndoe@gmail.com",
+    "status": "Active"
+  },
+  {
+    "name": "Jane Smith",
+    "email": "janesmith@gmail.com",
+    "status": "Inactive"
+  },
+  {
+    "name": "Michael Johnson",
+    "email": "michaelj@gmail.com",
+    "status": "Active"
+  },
+  {
+    "name": "Emily Brown",
+    "email": "emilybrown@gmail.com",
+    "status": "Active"
+  },
+  {
+    "name": "David Wilson",
+    "email": "davidwilson@gmail.com",
+    "status": "Active"
+  },
+  {
+    "name": "Sarah Lee",
+    "email": "sarahlee@gmail.com",
+    "status": "Inactive"
+  }
+]
+}
